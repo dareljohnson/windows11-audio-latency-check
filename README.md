@@ -268,6 +268,6 @@ This script modifies Windows power settings. While changes are reversible, use a
 
 ---
 
-**Author:** GitHub Copilot  
+**Author:** Darel Johnson  
 **Last Updated:** November 30, 2025  
 **Platform:** Windows 11 (PowerShell 5.1+)
