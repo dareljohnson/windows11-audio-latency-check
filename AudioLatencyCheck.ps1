@@ -1,7 +1,7 @@
 <# 
     Script: AudioLatencyCheck.ps1
     Purpose: Diagnose and tune Windows 11 system for real-time audio stability
-    Author: Copilot
+    Author: Darel Johnson
 #>
 
 Write-Host "=== Real-Time Audio Latency Diagnostic ===" -ForegroundColor Cyan
